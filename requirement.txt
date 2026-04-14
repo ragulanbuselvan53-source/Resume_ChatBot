@@ -1,0 +1,18 @@
+# Core
+streamlit>=1.32.0
+langchain>=0.1.0
+langchain-community>=0.0.20
+
+# PDF Processing
+pypdf>=4.0.0
+pdfplumber>=0.10.0
+
+# Embeddings (FREE - runs locally, no API needed)
+sentence-transformers>=2.5.0
+faiss-cpu>=1.7.4
+
+# LLM - Groq (FREE tier available)
+groq>=0.4.0
+
+# Utilities
+python-dotenv>=1.0.0
